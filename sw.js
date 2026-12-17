@@ -1,6 +1,6 @@
 /* ATLAS Learn service worker — يخزّن واجهة التطبيق فقط. لا يخزّن YouTube ولا بيانات API ولا الوسائط
    (الوسائط المصرح بها تُنزَّل إلى IndexedDB عبر مدير التنزيل). */
-const CACHE = 'atlas-shell-v3';
+const CACHE = 'atlas-shell-v4';
 const BASE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './brand/sorano-mark.png', './brand/sorano-lockup.png'];
 
 self.addEventListener('install', e => {
